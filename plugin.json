@@ -1,0 +1,28 @@
+{
+  "api": 1,
+  "minMardo": "1.2.8",
+  "id": "mardo.prose-lint",
+  "name": "Prose Lint",
+  "version": "0.9.0",
+  "description": "Review English prose, track readability, apply local Vale-style rules and polish Markdown typography offline.",
+  "main": "main.js",
+  "scope": "editor",
+  "documents": ["*.md", "*.markdown", "*.mdown", "*.txt"],
+  "permissions": ["edit"],
+  "commands": [
+    {"id": "summary", "title": "Prose Lint · Toggle Summary"},
+    {"id": "review", "title": "Prose Lint · Review Suggestions"},
+    {"id": "fix", "title": "Prose Lint · Fix at Cursor"},
+    {"id": "smart", "title": "Apply Smart Typography"},
+    {"id": "straight", "title": "Revert to Straight Quotes"}
+  ],
+  "settings": [
+    {"id": "sidebar", "title": "Show summary by default", "type": "boolean", "default": true},
+    {"id": "weak", "title": "Flag adverbs, qualifiers and weasel words", "type": "boolean", "default": true},
+    {"id": "passive", "title": "Flag possible passive voice", "type": "boolean", "default": true},
+    {"id": "complexity", "title": "Underline hard sentences", "type": "boolean", "default": true},
+    {"id": "symbols", "title": "Convert (c), (tm) and arrows", "type": "boolean", "default": false},
+    {"id": "inclusive", "title": "Suggest inclusive alternatives", "type": "boolean", "default": true},
+    {"id": "rules", "title": "Custom Vale subset rules (JSON or YAML)", "type": "text", "default": ""}
+  ]
+}
